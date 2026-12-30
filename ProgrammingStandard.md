@@ -9,16 +9,26 @@
 
 ### Component Universal Structure
 
+`docs` is optional.
+
+`.Sc` stands for Smart Contract. Inside are project codes for various smart contract languages. Such as `ethere`
+
+`.Zkt` stands for Zero-knowledge Target. Inside are project codes for various zkvm languages. 
+
 ```
 xxx.Component\
-  - xxx.sc\
-  - xxx.zkt\
+  - docs\
+  - xxx.Sc\
+  - xxx.Zkt\
   - README.md
   - Component.json
   - Iface.json
+  - LICENSE
 ```
 
 ### Repo Root Structure
+
+`type_alias` stores mappings for various language types as well as declarations for non-business code. Checker will use it to check 
 
 ```
 xxx.Component\
@@ -30,7 +40,9 @@ type_alias\
   - zk_target\
     JoltZkvmAlias.json
     SP1ZkvmAlias.json
+docs\
 README.md
+LICENSE
 ```
 
 ### Component.json Structure
@@ -50,6 +62,8 @@ README.md
 ```
 
 ### xxxAlias.json Structure
+
+`xxxAlias.json` declares version code, type match, and non-business code.
 
 ``` json
 {}
