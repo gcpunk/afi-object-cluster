@@ -1,0 +1,5 @@
+{
+    "rust-analyzer.linkedProjects": [
+        "./individual.Component/sp1_zkvm.Zkt/right-check/Cargo.toml"
+    ]
+}
